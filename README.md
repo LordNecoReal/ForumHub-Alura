@@ -1,4 +1,4 @@
-# FórumHub - (Projeto em desenvolvimento / incompleto)
+# DesafioFórumHub - (Projeto em desenvolvimento / incompleto)
 
 API de Discussão em Spring Boot 🚀
 
