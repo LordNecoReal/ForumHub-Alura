@@ -60,5 +60,4 @@ Push para a branch (git push origin feature/nova-feature)
 Abra um Pull Request
 
 
-Contato
-Lucas G. Silva - @LucasGmez - lucasgomez1818@gmail.com
+criado por Lord Neco
